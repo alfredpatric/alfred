@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Alfred Patric — Personal Website</title>
+  <meta name="description" content="Personal website and portfolio of Alfred Patric: product leader, builder, and lifelong learner." />
+  <meta property="og:title" content="Alfred Patric — Personal Website" />
+  <meta property="og:description" content="Product leader, builder, and lifelong learner." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="/og-image.jpg" />
+  <meta name="theme-color" content="#0f172a" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>🅰️</text></svg>">
+  <style>
+    :root{
+      --bg:#0b1020; --card:#0f1430; --muted:#9aa4b2; --text:#e6eaf0; --accent:#7dd3fc; --border:#1f2a44;
+      --max:1100px; --radius:18px; --shadow:0 10px 30px rgba(0,0,0,.25);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0; font:16px/1.6 system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji"; color:var(--text); background:radial-gradient(1200px 800px at 10% -10%, #1c2548, transparent), radial-gradient(900px 600px at 110% 10%, #0c2038, transparent), var(--bg);}
+    a{color:var(--accent); text-decoration:none}
+    a:hover{text-decoration:underline}
+    header{position:sticky; top:0; backdrop-filter:saturate(160%) blur(8px); background:rgba(11,16,32,.75); border-bottom:1px solid var(--border); z-index:10}
+    nav{max-width:var(--max); margin:auto; display:flex; gap:16px; align-items:center; padding:12px 20px}
+    .logo{font-weight:700; letter-spacing:.3px}
+    .spacer{flex:1}
+    .btn{display:inline-flex; align-items:center; gap:8px; padding:10px 14px; background:#0b1a33; border:1px solid var(--border); border-radius:10px; box-shadow:var(--shadow)}
+    .btn:hover{background:#0f2144}
+    main{max-width:var(--max); margin:0 auto; padding:28px 20px 80px}
+    .hero{display:grid; grid-template-columns:1.2fr .8fr; gap:28px; align-items:center; padding:32px 0}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,.00)); border:1px solid var(--border); border-radius:var(--radius); box-shadow:var(--shadow)}
+    .hero .card{padding:28px}
+    .tag{display:inline-block; padding:6px 10px; background:#0f2144; border:1px solid var(--border); border-radius:999px; font-size:.85rem; color:#b9c4d3}
+    h1{font-size:clamp(28px, 3.2vw, 44px); line-height:1.2; margin:14px 0}
+    h2{font-size:clamp(22px, 2.2vw, 32px); margin:0 0 10px}
+    p{margin:0 0 14px}
+    .grid{display:grid; gap:18px}
+    .grid-3{grid-template-columns:repeat(3, 1fr)}
+    .grid-2{grid-template-columns:repeat(2, 1fr)}
+    .stack{display:flex; flex-wrap:wrap; gap:8px}
+    .muted{color:var(--muted)}
+    .avatar{width:180px; height:180px; border-radius:24px; object-fit:cover; border:1px solid var(--border); box-shadow:var(--shadow)}
+    section{margin:36px 0}
+    .item{padding:18px; border:1px solid var(--border); border-radius:14px}
+    .item h3{margin:0 0 6px; font-size:18px}
+    .item small{color:var(--muted)}
+    footer{max-width:var(--max); margin:40px auto; padding:20px; border-top:1px solid var(--border); color:#b9c4d3}
+    /* Mobile */
+    @media (max-width:900px){ .hero{grid-template-columns:1fr} .grid-3{grid-template-columns:1fr} .grid-2{grid-template-columns:1fr} nav{padding:10px 14px}}
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Alfred Patric",
+    "jobTitle": "Senior Product Manager",
+    "url": "https://example.com",
+    "sameAs": ["https://www.linkedin.com/in/your-profile", "https://github.com/your-github"]
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">Alfred Patric</div>
+      <div class="spacer"></div>
+      <a class="btn" href="#projects" aria-label="Jump to Projects">Projects</a>
+      <a class="btn" href="#writing" aria-label="Jump to Writing">Writing</a>
+      <a class="btn" href="#contact" aria-label="Jump to Contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="card">
+        <span class="tag">Senior Product Manager • SaaS · VOD · Fintech</span>
+        <h1>Building products that balance user value and business impact.</h1>
+        <p class="muted">12+ years in software, 8 years in product. Led global launches, scaled platforms to millions, and shipped AI-powered features end‑to‑end. Currently in Việt Nam, open to roles with relocation or remote.</p>
+        <div class="stack" aria-label="Quick actions">
+          <a class="btn" href="/Alfred-Patric-Resume.pdf" download>Download résumé</a>
+          <a class="btn" href="mailto:hello@example.com">Email</a>
+          <a class="btn" href="https://www.linkedin.com/in/your-profile" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn" href="https://github.com/your-github" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+      <div class="card" style="text-align:center; padding:22px">
+        <img class="avatar" src="https://images.unsplash.com/photo-1527980965255-d3b416303d12?q=80&w=600&auto=format&fit=crop" alt="Portrait placeholder" />
+        <p class="muted" style="margin-top:10px">Replace with your photo</p>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About</h2>
+      <div class="item">
+        <p>I’m Alfred, a product leader who loves turning messy problems into simple, lovable products. I’ve built in <strong>VOD</strong>, <strong>logistics</strong>, and <strong>fintech</strong>, and I care about clear strategy, crisp execution, and measurable outcomes.</p>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Selected Projects</h2>
+      <div class="grid grid-3">
+        <article class="item">
+          <h3>Journee Platform</h3>
+          <small class="muted">Product Lead • 2023–2025</small>
+          <p>Scaled a branded VOD/commerce experience; improved conversion +18% and reduced churn −12% with personalization and paywall experiments.</p>
+          <a href="#" aria-label="Read more about Journee">Case study →</a>
+        </article>
+        <article class="item">
+          <h3>Loyalty OS</h3>
+          <small class="muted">Side project</small>
+          <p>Unified points, tiers, and offers across partners; API-first with rule engine and merchant dashboards.</p>
+          <a href="#" aria-label="Read more about Loyalty OS">Case study →</a>
+        </article>
+        <article class="item">
+          <h3>Transit Optimizer</h3>
+          <small class="muted">Research</small>
+          <p>Routing + demand forecasting to reduce wait times; pilot showed −9% average delay across two corridors.</p>
+          <a href="#" aria-label="Read more about Transit Optimizer">Case study →</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <div class="grid grid-2">
+        <div class="item">
+          <h3>Lead Product Manager — HR/Recruitment Tech</h3>
+          <small class="muted">2024–2025</small>
+          <p>Drove ATS and onboarding flows; cut time‑to‑hire by 22% via automation, analytics, and better candidate comms.</p>
+        </div>
+        <div class="item">
+          <h3>Senior Product Manager — VOD</h3>
+          <small class="muted">2021–2024</small>
+          <p>Launched multi‑region apps; increased MAU +34% and watch‑time +27% with search, recommendations, and UX polish.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="writing">
+      <h2>Writing</h2>
+      <div class="grid grid-3">
+        <a class="item" href="#"><h3>How to pick the next bet</h3><p class="muted">A framework for evaluating products by upside, risk, and learning.</p></a>
+        <a class="item" href="#"><h3>PM metrics that matter</h3><p class="muted">Focus on a few numbers that actually move the business.</p></a>
+        <a class="item" href="#"><h3>Pareto your roadmap</h3><p class="muted">Deliver 80% of value with 20% of effort.</p></a>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="item">
+        <p>Best way to reach me is email: <a id="email" href="mailto:hello@example.com">hello@example.com</a></p>
+        <div class="stack">
+          <button class="btn" id="copy">Copy email</button>
+          <a class="btn" href="https://cal.com/your-handle" target="_blank" rel="noopener">Book a chat</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div>
+      © <span id="year"></span> Alfred Patric · Built with a single HTML file. <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script>
+    // Copy email
+    document.getElementById('copy')?.addEventListener('click', () => {
+      const email = document.getElementById('email').textContent.trim();
+      navigator.clipboard.writeText(email).then(()=>{
+        const btn = document.getElementById('copy');
+        const old = btn.textContent; btn.textContent = 'Copied!';
+        setTimeout(()=>btn.textContent = old, 1200);
+      });
+    });
+    // Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
